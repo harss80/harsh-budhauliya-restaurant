@@ -21,7 +21,7 @@ export default function HomePage() {
       <EventsMarquee />
       <FoodGallery />
       <HarmonsIntro />
-    
+
       <BigFoodBeerSection />
       <FinalShowcaseSection />
       <BottomPitchSection />
@@ -32,7 +32,7 @@ export default function HomePage() {
       <GuestFeedback />
       <ChefsSpecial />
       <Footer />
-      
+
     </>
   );
 }
